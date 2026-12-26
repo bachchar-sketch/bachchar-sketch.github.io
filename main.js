@@ -70,11 +70,6 @@
   var lamp=new THREE.PointLight(0xffb45a,0,14),rim=new THREE.PointLight(0xa855f7,0,20),scr=new THREE.PointLight(0x8fb4ff,0,6);
   lamp.position.set(1.9,-.1,1.6);rim.position.set(-4,2,-2);scr.position.set(-.8,-.1,.9);
   [amb,dir,lamp,rim,scr].forEach(function(l){sc.add(l);});
-  /* --- rendu plus réel : lumière d'ambiance réduite, ciel doux, ombres moelleuses, environnement réfléchissant --- */
-  amb.intensity=.55;
-  var hemi=new THREE.HemisphereLight(0xc3d4ff,0x2b2018,.3);
-  var fill=new THREE.DirectionalLight(0xcfd8ff,.3);fill.position.set(-5,2.5,6);sc.add(fill);sc.add(hemi);
-  dir.shadow.radius=4;dir.shadow.bias=-0.0004;dir.shadow.normalBias=.02;
   function mesh(g,c,x,y,z,s){var m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c,roughness:.6}));m.position.set(x,y,z);if(s)m.scale.set(s[0],s[1],s[2]);return m;}
   var T=[];
   function tm(d,n){var t={m:new THREE.MeshStandardMaterial({color:d,roughness:.85}),d:new CL(d),n:new CL(n)};T.push(t);return t;}
@@ -99,7 +94,7 @@
   var sp=new Float32Array(70*3);for(var i=0;i<70;i++){sp[i*3]=-.5+Math.random()*4.8;sp[i*3+1]=-.7+Math.random()*3.6;sp[i*3+2]=-5.2;}
   var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(sp,3));
   var starM=new THREE.PointsMaterial({color:0xffffff,size:.06,transparent:true,opacity:0});sc.add(new THREE.Points(sg,starM));
-  var cloudM=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.62}),clouds=[];
+  var cloudM=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.9}),clouds=[];
   [[0,2.3,1],[1.8,1.6,.8],[3.1,2.7,.9]].forEach(function(c){
     var g=new THREE.Group();g.position.set(c[0],c[1],-5.1);g.scale.setScalar(c[2]);
     [[0,0,.45],[.5,.08,.35],[-.5,-.02,.33]].forEach(function(b){var m=new THREE.Mesh(new THREE.SphereGeometry(b[2],12,8),cloudM);m.position.set(b[0],b[1],0);m.scale.y=.6;g.add(m);});
@@ -125,7 +120,7 @@
   var lt=new THREE.Group();lt.position.x=-.8;sc.add(lt);
   lt.add(mesh(new THREE.BoxGeometry(2.3,.07,1.5),0xa9abb0,0,-1.46,.9));
   var hg=new THREE.Group();hg.position.set(0,-1.43,1.65);hg.rotation.x=-.25;lt.add(hg);
-  hg.add(mesh(new THREE.BoxGeometry(2.3,1.2,.06),0x8f9199,0,.6,0));
+  hg.add(mesh(new THREE.BoxGeometry(2.3,1.2,.06),0xb5b7bc,0,.6,0));
   var lg=new THREE.Mesh(new THREE.CircleGeometry(.17,24),new THREE.MeshBasicMaterial({color:0xffffff}));lg.position.set(0,.62,.04);hg.add(lg);
   var mug=new THREE.Group();mug.position.set(.9,-1.3,1.3);sc.add(mug);
   mug.add(mesh(new THREE.CylinderGeometry(.22,.19,.4,20),0xf5f5f5,0,0,0));
@@ -156,34 +151,16 @@
   for(var j=0;j<5;j++)head.add(mesh(new THREE.SphereGeometry(.24,12,10),hc,-.6+j*.3,.62,.72));
   var eyes=new THREE.Group();head.add(eyes);var pup=[];
   [-.38,.38].forEach(function(x){
-    var e=new THREE.Group();e.position.set(x,0,.9);
+    var e=new THREE.Group();e.position.set(x,0,.86);
     e.add(mesh(new THREE.SphereGeometry(.2,24,16),0xffffff,0,0,0,[1,1.1,.5]));
     var p=mesh(new THREE.SphereGeometry(.1,16,12),0x14212b,0,0,.07);e.add(p);pup.push(p);eyes.add(e);
-    var b=mesh(new THREE.BoxGeometry(.44,.07,.05),0x0d0a09,x,.28,.885);b.rotation.z=x<0?-.05:.05;head.add(b);
+    var b=mesh(new THREE.BoxGeometry(.46,.1,.06),0x0d0a09,x,.27,.88);b.rotation.z=x<0?-.2:.2;head.add(b);
   });
   head.add(mesh(new THREE.SphereGeometry(.14,16,12),0xd08560,0,-.2,.97));
   var mo=mesh(new THREE.TorusGeometry(.2,.045,8,24,Math.PI),0x7a3f33,0,-.5,.9);mo.rotation.z=Math.PI;head.add(mo);
   head.add(mesh(new THREE.BoxGeometry(.4,.045,.05),0x2a1c16,0,-.31,.93));
   [-1,1].forEach(function(s2){head.add(mesh(new THREE.SphereGeometry(.1,12,10),0xffffff,s2*1.08,-.02,.1));head.add(mesh(new THREE.CylinderGeometry(.04,.04,.45,10),0xffffff,s2*1.1,-.28,.1));});
   var col=mesh(new THREE.TorusGeometry(.62,.2,12,28),0x4a4a36,0,-1.1,.1);col.rotation.x=1.35;ch.add(col);
-  /* --- personnage moins cartoon + matières moins plastiques --- */
-  eyes.scale.setScalar(.9);
-  head.scale.setScalar(.88);head.position.y=.3;
-  ch.add(mesh(new THREE.CylinderGeometry(.3,.34,.5,18),SK,0,-.72,.02));
-  mo.scale.set(.92,.8,1);
-  ch.traverse(function(o){if(o.isMesh&&o.material&&o.material.color){var h=o.material.color.getHex();
-    if(h===0xcf9770||h===0xd08560){o.material.roughness=.66;o.material.metalness=0;}
-    else if(o.material.roughness!=null){o.material.roughness=Math.max(o.material.roughness,.55);}}});
-  /* --- ombre de contact au sol : ancre les objets --- */
-  (function(){
-    var c=document.createElement('canvas');c.width=c.height=128;var x=c.getContext('2d');
-    var g=x.createRadialGradient(64,64,6,64,64,62);
-    g.addColorStop(0,'rgba(0,0,0,.6)');g.addColorStop(.6,'rgba(0,0,0,.22)');g.addColorStop(1,'rgba(0,0,0,0)');
-    x.fillStyle=g;x.fillRect(0,0,128,128);
-    var t=new THREE.CanvasTexture(c);
-    var p=new THREE.Mesh(new THREE.PlaneGeometry(13,7),new THREE.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,opacity:.9}));
-    p.rotation.x=-Math.PI/2;p.position.set(-1,-3.14,1.2);sc.add(p);
-  })();
 
   /* ---- Chat noir 3D animé : jour = sur le rebord de la fenêtre ; nuit = endormi sur le bureau ---- */
   function smoothS(a,b,x){x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x);}
@@ -262,8 +239,8 @@
     t/=1000;
     nv+=((root.getAttribute('data-theme')==='light'?0:1)-nv)*.05;
     T.forEach(function(k){k.m.color.copy(k.d).lerp(k.n,nv);});
-    amb.color.copy(cA).lerp(cB,nv);amb.intensity=.62-.26*nv;dir.color.copy(cD).lerp(cE,nv);dir.intensity=1.0-.4*nv;
-    lamp.intensity=1.85*nv;rim.intensity=1.55*nv;scr.intensity=1.05*nv;bulb.material.color.copy(bD).lerp(bN,nv);
+    amb.color.copy(cA).lerp(cB,nv);amb.intensity=.72-.45*nv;dir.color.copy(cD).lerp(cE,nv);dir.intensity=1.15-.85*nv;
+    lamp.intensity=2.4*nv;rim.intensity=2*nv;scr.intensity=1.5*nv;bulb.material.color.copy(bD).lerp(bN,nv);
     nightM.opacity=nv;starM.opacity=nv*(.65+.35*Math.sin(t*3));
     sunD.material.opacity=1-nv;sunG.material.opacity=.3*(1-nv);moonD.material.opacity=nv;moonG.material.opacity=.25*nv;cloudM.opacity=.9*(1-nv);
     trees.forEach(function(k){k.g.rotation.z=Math.sin(t*1.3+k.p)*.035+Math.sin(t*3.1+k.p*2)*.01;});
