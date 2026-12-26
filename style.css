@@ -151,3 +151,16 @@ nav a.brand{display:inline-flex;align-items:center;gap:10px;margin-left:0;color:
 nav a.brand:hover{color:var(--text)}
 .brandmark{width:28px;height:28px;display:block;flex:0 0 auto}
 @media(max-width:560px){nav a.brand span{display:none}.brandmark{width:26px;height:26px}}
+
+/* ---- hero v2 : pastille dispo, lead + boutons visibles, grille rééquilibrée ---- */
+.lead,.btns{display:block}
+.btns{display:flex}
+.hero{grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.left{grid-column:1;grid-row:1;align-self:center}
+#stage{grid-column:2;grid-row:1;height:min(66vh,540px)}
+.lead{max-width:54ch;margin-top:22px}
+.disp{display:flex;width:fit-content;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 60%,transparent);background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--text);font-size:.8rem;font-weight:600;letter-spacing:.05em;margin:0 0 20px;text-transform:uppercase}
+.disp i{width:8px;height:8px;border-radius:50%;background:#2fd47a;flex:none;box-shadow:0 0 0 0 rgba(47,212,122,.7);animation:dispPulse 1.9s infinite}
+@keyframes dispPulse{0%{box-shadow:0 0 0 0 rgba(47,212,122,.65)}70%{box-shadow:0 0 0 9px rgba(47,212,122,0)}100%{box-shadow:0 0 0 0 rgba(47,212,122,0)}}
+@media(prefers-reduced-motion:reduce){.disp i{animation:none}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:26px}.lead,.btns{display:block}.btns{display:flex}#stage{grid-column:1;grid-row:auto;order:-1;height:340px}.left{grid-column:1;grid-row:auto}.disp{margin-bottom:16px}.lead{margin-top:18px}}
