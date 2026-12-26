@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bachchar’s Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>Bachchar’s Portfolio</b><div><a href="#apropos">À propos</a><a href="#formation">Formation</a><a href="#experience">Stage</a><a href="#projets">Projets</a><a href="#stack">Stack</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Changer de thème" title="Clair / Sombre">🌙</button></div></nav>
+
+<main>
+<header class="hero"><div class="left">
+  <span class="hello">Salut, je suis</span>
+  <h1>BACHCHAR<br>RASSIKH</h1><div class="badges"><span>Futur ingénieur</span><span>IA &amp; Santé</span><span>Génie digital</span></div>
+  <p class="lead">Élève ingénieur, je conçois des applications web et des solutions d’intelligence artificielle pour mettre la technologie au service des patients.</p>
+  <div class="btns"><a class="btn p" href="#apropos">En savoir plus</a><a class="btn s" href="#formation">Ma formation</a></div>
+</div>
+<div id="stage"><canvas id="hero3d"></canvas></div>
+
+</header>
+
+<div class="profile"><img class="avatar" src="assets/avatar.jpg" alt="Bachchar Rassikh" width="256" height="256"><div><div class="pname">Bachchar Rassikh</div><div class="prole">AI ENGINEER</div></div><a class="mailbtn cvbtn" href="assets/CV_Bachchar_Rassikh.pdf" download="CV_Bachchar_Rassikh.pdf">⬇ Télécharger mon CV</a></div>
+<section id="apropos">
+  <h2>À propos</h2>
+  <div class="about">
+    <div>
+      <p>Je suis un futur ingénieur passionné par les technologies numériques, l’intelligence artificielle et le développement de solutions innovantes dans le domaine de la santé.</p>
+      <p>Mon approche repose sur trois piliers : <b>comprendre les besoins</b>, <b>concevoir des solutions</b> et <b>mesurer leur impact</b>.</p>
+      <p>Je m’intéresse particulièrement au développement d’applications web au service des patients, à l’exploitation intelligente des données médicales et à l’intégration de l’IA dans les systèmes de santé.</p>
+      <p>Au-delà de mes compétences techniques, je développe une approche orientée résultats, fondée sur la communication, la négociation, la prise de décision et le suivi des indicateurs de performance (KPI).</p>
+      <p><b>Ma vision :</b> mettre la technologie au service de l’humain en transformant les besoins réels en solutions numériques utiles, accessibles et performantes.</p>
+      <p class="cta">Un projet en santé numérique, un stage, une collaboration ? <a href="#contact">Parlons-en.</a></p>
+    </div>
+    <div class="side">    <div class="card">
+      <h3>En bref</h3>
+      <div class="chips"><span>Développement web</span><span>Intelligence artificielle</span><span>Santé numérique</span><span>Python</span><span>Machine learning</span><span>Data mining</span><span>Analyse statistique</span><span>KPI</span></div>
+    </div></div>
+  </div>
+</section>
+
+<section id="formation">
+  <h2>Formation</h2>
+  <div class="tl">
+    <div class="item"><small>2025 – Aujourd’hui</small><h3>Élève ingénieur – UIB</h3><p>Génie digital et intelligence artificielle appliquée à la santé.</p></div>
+    <div class="item"><small>2023 – 2025</small><h3>Classes préparatoires</h3><p>UIB.</p></div>
+    <div class="item"><small>2023</small><h3>Baccalauréat</h3><p>Sciences physiques.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Stage</h2>
+  <div class="tl">
+    <div class="item"><small>Hôpital Hassan II</small><h3>Service biomédical – Gestion et digitalisation des équipements médicaux</h3>
+      <ul>
+        <li>Découverte du processus d’installation et de mise en service des dispositifs médicaux.</li>
+        <li>Participation au suivi des opérations de vérification et de maintenance.</li>
+        <li>Étude des processus de gestion et de traçabilité des équipements.</li>
+        <li>Contribution à la digitalisation de l’inventaire et du suivi des interventions.</li>
+        <li>Identification des opportunités d’intégration de solutions numériques et d’intelligence artificielle.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section id="projets"><h2>Mes projets</h2><p class="hintp">Clique sur une image pour l’agrandir.</p><div class="proj">
+<div class="pc"><span class="num">01</span><h3>Détection du diabète</h3><img src="assets/projet-1-diabete.jpg" alt="Illustration : symptômes du diabète, glycémie à 1,18 g/L et HbA1c à 6,1 %" loading="lazy"><p>Développement d’un programme Python qui estime le risque de diabète à partir du poids, de la taille, de l’âge, de la glycémie et de l’IMC.</p><div class="chips"><span>Python</span></div></div>
+<div class="pc"><span class="num">02</span><h3>SupCard <small>Projet FabLab</small></h3><img src="assets/projet-2-supcard.jpg" alt="Illustration : un étudiant paie avec sa carte SupCard à la cafétéria" loading="lazy"><p>Carte NFC destinée aux étudiants de SupTech, qui simplifie la gestion de diverses transactions au sein de l’université en convertissant l’argent en points numériques.</p></div>
+<div class="pc"><span class="num">03</span><h3>Souris virtuelle &amp; commandes magiques par vision IA</h3><img src="assets/projet-3-souris-virtuelle.jpg" alt="Les cinq gestes de la main pour contrôler l’ordinateur" loading="lazy"><p>Contrôlez votre ordinateur Windows à distance, sans le toucher, par la main et les expressions du visage !</p>
+<details open><summary>Les 5 gestes</summary><ul>
+<li>👆 <b>Index levé seul</b> : déplace le curseur fluidement à l’écran.</li>
+<li>👌 <b>Pincer pouce + index</b> : clic gauche (maintenir le pincement et déplacer la main pour le glisser-déposer).</li>
+<li>🤞 <b>Pincer pouce + majeur</b> : clic droit.</li>
+<li>✌️ <b>Index + majeur levés</b> : défilement haut / bas.</li>
+<li>✊ <b>Poing fermé</b> : mode pause (reposer sa main).</li>
+</ul></details></div>
+<div class="pc"><div class="ptxt"><span class="num">04</span><span class="badge">En cours</span><h3>PREVIMED AI</h3><figure class="pimg"><img src="assets/projet-4-previmed-ai.jpg" alt="Tableau de bord PREVIMED AI : prédiction du risque, IA explicable SHAP, dossiers patients et assistant médical" loading="lazy"></figure>
+<p>Plateforme web intelligente d’aide à la décision médicale, conçue pour exploiter l’intelligence artificielle et le machine learning dans l’analyse et le suivi des données de santé.</p>
+<p>Le projet vise à développer un système capable d’analyser différents paramètres médicaux afin d’estimer les niveaux de risque associés à certaines pathologies chroniques, notamment le diabète, les maladies cardiovasculaires et l’hypertension artérielle. Il intègre des modèles prédictifs qui classent les risques en niveaux faible, moyen ou élevé, ainsi que des techniques d’IA explicable (Explainable AI), notamment SHAP, pour identifier les facteurs qui influencent les résultats et faciliter leur interprétation.</p>
+<p>La plateforme permet également la gestion des dossiers patients, l’historique des consultations, le suivi de l’évolution des indicateurs de santé et la visualisation des résultats à travers des tableaux de bord interactifs destinés aux patients et aux professionnels de santé.</p>
+<p>En complément, PREVIMED AI intègre un assistant conversationnel intelligent basé sur l’architecture RAG (Retrieval-Augmented Generation), qui répond aux questions des utilisateurs à partir de sources documentaires médicales fiables et fournit des informations contextualisées.</p>
+<div class="chips"><span>Java Spring Boot</span><span>Python</span><span>SQL</span><span>Machine learning</span><span>SHAP</span><span>RAG</span></div></div>
+</div>
+<div class="pc wide"><div class="ptxt"><span class="num">05</span><h3>AI Protector</h3><figure class="pimg"><img src="assets/projet-5-ai-protector.jpg" alt="Schéma du système AI Protector : détection du visage, alerte, détection de plusieurs visages et rapport final" loading="lazy"></figure>
+<p><b>Système intelligent de surveillance des examens par vision IA.</b> L’objectif est de surveiller automatiquement un étudiant pendant un examen à l’aide de sa webcam.</p>
+<ol>
+<li><b>Regard vers l’écran</b> : le système vérifie que l’étudiant regarde son écran.</li>
+<li><b>Détection du regard</b> : s’il tourne la tête vers la gauche ou la droite, une anomalie est détectée.</li>
+<li><b>Alerte sur PC</b> : un avertissement apparaît si le regard reste dirigé ailleurs pendant une durée définie.</li>
+<li><b>Détection de plusieurs visages</b> : alerte si une autre personne apparaît dans le champ de la caméra.</li>
+<li><b>Rapport final</b> : enregistre les alertes avec leur heure et leur type.</li>
+</ol>
+<div class="chips"><span>Python</span><span>OpenCV</span><span>MediaPipe Face</span><span>PyAutoGUI / Plyer</span></div></div>
+</div>
+</div></section>
+<section id="stack"><h2>Ma tech stack</h2><div class="box"><canvas id="stack3d"></canvas></div></section>
+<section id="contact"><h2>Contact</h2><div><div><p class="crow"><span class="lbl">Gmail :</span> <a id="mail" class="mailbtn" href="mailto:bachchar.rassikh@gmail.com">bachchar.rassikh@gmail.com</a></p><p class="crow"><span class="lbl">GitHub :</span> <a class="mailbtn" href="https://github.com/bachchar-sketch" target="_blank" rel="noopener noreferrer">github.com/bachchar-sketch</a></p></div></div></section>
+</main>
+<footer>© Bachchar Rassikh</footer>
+
+<div id="tip">Touche-moi pour tirer le rideau !</div>
+<button id="mascot" type="button" aria-label="Tirer le rideau pour changer de thème">
+<svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="42" cy="142" rx="13" ry="6" fill="#14212b"/><ellipse cx="78" cy="142" rx="13" ry="6" fill="#14212b"/>
+<rect x="14" y="14" width="92" height="126" rx="46" fill="var(--accent)"/>
+<path d="M22 108 Q60 128 98 108 L98 118 Q60 140 22 118 Z" fill="#fff" opacity=".85"/>
+<g class="arm"><path d="M98 92 Q116 100 114 124" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="114" cy="125" r="7" fill="#fff"/></g>
+<path d="M22 92 Q4 100 6 124" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="6" cy="125" r="7" fill="#fff"/>
+<g class="eye"><circle cx="43" cy="58" r="16" fill="#fff"/><circle class="pupil" cx="43" cy="58" r="7" fill="#14212b"/></g>
+<g class="eye"><circle cx="77" cy="58" r="16" fill="#fff"/><circle class="pupil" cx="77" cy="58" r="7" fill="#14212b"/></g>
+<path class="mouth" d="M50 92 Q60 100 70 92" stroke="#14212b" stroke-width="4" stroke-linecap="round" fill="#14212b"/>
+</svg></button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+
+
+
+
+<div id="lb" role="dialog" aria-label="Image agrandie"><img alt=""></div>
+
+<script src="main.js"></script>
+</body>
+</html>
