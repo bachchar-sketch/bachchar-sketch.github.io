@@ -198,7 +198,7 @@
   [-.35,4.15].forEach(function(x){sc.add(mesh(new THREE.BoxGeometry(.5,4.1,.3),0xd8c9ad,x,1.1,-3.55));});
   /* chat du jour (assis sur le rebord, grand) */
   var CHM=new THREE.MeshStandardMaterial({color:0xd9cdb8,roughness:1,emissive:0x1a1814}),CWD=new THREE.MeshStandardMaterial({color:0x6a4a30,roughness:.7}),LH=.62;
-  var chair=new THREE.Group();chair.position.set(3.35,-3.2,-.2);chair.rotation.y=-.35;chair.scale.setScalar(.9);sc.add(chair);
+  var chair=new THREE.Group();chair.position.set(2.55,-2.42,.45);chair.rotation.y=-.5;chair.scale.setScalar(.85);sc.add(chair);
   [[-.75,-.6],[.75,-.6],[-.75,.6],[.75,.6]].forEach(function(l){chair.add(M2(new THREE.CylinderGeometry(.08,.05,LH,10),CWD,l[0],LH/2,l[1]));});
   chair.add(M2(new THREE.BoxGeometry(1.8,.36,1.45),CHM,0,LH+.18,0));
   chair.add(M2(new THREE.SphereGeometry(1,24,16),CHM,0,LH+.4,.06,.86,.2,.68));
