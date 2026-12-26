@@ -423,6 +423,7 @@
       if(cur)cur.classList.add('grab');
     }
   });
+  addEventListener('scroll',function(){if(cur){cur.style.transform='';cur.classList.remove('grab');cur=null;ox=oy=vx=vy=0;need=true;}},{passive:true});
   function frame(){
     requestAnimationFrame(frame);
     hx+=(mx-hx)*.3;hy+=(my-hy)*.3;
