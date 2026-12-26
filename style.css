@@ -147,8 +147,3 @@ nav>div{flex-wrap:wrap;justify-content:flex-end}
 .pc .pimg img{width:100%;margin:0}
 .ptxt::after{content:"";display:block;clear:both}
 @media(max-width:800px){.proj{grid-template-columns:1fr!important}.pc .pimg,.pc.wide .pimg{float:none;width:100%;margin:12px 0}.pc>img{width:100%}}
-nav a.brand{display:inline-flex;align-items:center;gap:10px;margin-left:0;color:var(--text);font-weight:800;font-size:1rem;letter-spacing:.02em;text-decoration:none}
-nav a.brand em{font-style:normal;color:#e11d2e}
-nav a.brand:hover{color:var(--text)}
-.brandmark{width:26px;height:26px;display:block;flex:0 0 auto;color:var(--text)}
-@media(max-width:700px){.brandmark{width:22px;height:22px}nav a.brand{font-size:.8rem;gap:8px}}
