@@ -208,11 +208,11 @@ nav a.brand:hover{color:var(--text)}
 }
 
 /* ---- salutation d'entree : le personnage fait coucou ---- */
-#stage .greet{position:absolute;left:41%;top:11%;z-index:2;pointer-events:none;
-  background:var(--accent);color:var(--bg);font-weight:800;font-size:clamp(.8rem,1.35vw,1rem);
-  letter-spacing:.01em;line-height:1;padding:11px 15px;border-radius:16px 16px 16px 5px;
+#stage .greet{position:absolute;left:41%;top:9%;z-index:2;pointer-events:none;
+  background:var(--accent);color:var(--bg);font-weight:800;font-size:clamp(.72rem,1.15vw,.92rem);
+  letter-spacing:.01em;line-height:1.25;padding:10px 14px;border-radius:16px 16px 16px 5px;max-width:50%;
   box-shadow:0 12px 28px rgba(0,0,0,.28),0 0 0 1px rgba(255,255,255,.12) inset;
-  opacity:0;transform-origin:6% 100%;white-space:nowrap;will-change:transform,opacity}
+  opacity:0;transform-origin:6% 100%;white-space:normal;text-wrap:balance;will-change:transform,opacity}
 #stage .greet::after{content:"";position:absolute;left:10px;bottom:-6px;width:12px;height:12px;
   background:inherit;border-radius:0 0 3px 0;transform:rotate(45deg) skew(6deg,6deg);opacity:.999}
 #stage.saying .greet{animation:helloIn 3.1s cubic-bezier(.22,.9,.24,1) forwards}
@@ -223,4 +223,5 @@ nav a.brand:hover{color:var(--text)}
   72%{opacity:1;transform:translateY(0) scale(1) rotate(-3deg)}
   100%{opacity:0;transform:translateY(-12px) scale(.97) rotate(-3deg)}
 }
+@media (max-width:800px){#stage .greet{left:20%;top:8%;max-width:68%;font-size:.8rem;padding:9px 12px}}
 @media (prefers-reduced-motion: reduce){#stage.saying .greet{animation:none;opacity:0}}
