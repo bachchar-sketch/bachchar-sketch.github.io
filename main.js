@@ -99,7 +99,7 @@
   var sp=new Float32Array(70*3);for(var i=0;i<70;i++){sp[i*3]=-.5+Math.random()*4.8;sp[i*3+1]=-.7+Math.random()*3.6;sp[i*3+2]=-5.2;}
   var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(sp,3));
   var starM=new THREE.PointsMaterial({color:0xffffff,size:.06,transparent:true,opacity:0});sc.add(new THREE.Points(sg,starM));
-  var cloudM=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.9}),clouds=[];
+  var cloudM=new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.62}),clouds=[];
   [[0,2.3,1],[1.8,1.6,.8],[3.1,2.7,.9]].forEach(function(c){
     var g=new THREE.Group();g.position.set(c[0],c[1],-5.1);g.scale.setScalar(c[2]);
     [[0,0,.45],[.5,.08,.35],[-.5,-.02,.33]].forEach(function(b){var m=new THREE.Mesh(new THREE.SphereGeometry(b[2],12,8),cloudM);m.position.set(b[0],b[1],0);m.scale.y=.6;g.add(m);});
@@ -262,7 +262,7 @@
     t/=1000;
     nv+=((root.getAttribute('data-theme')==='light'?0:1)-nv)*.05;
     T.forEach(function(k){k.m.color.copy(k.d).lerp(k.n,nv);});
-    amb.color.copy(cA).lerp(cB,nv);amb.intensity=.78-.34*nv;dir.color.copy(cD).lerp(cE,nv);dir.intensity=1.2-.6*nv;
+    amb.color.copy(cA).lerp(cB,nv);amb.intensity=.62-.26*nv;dir.color.copy(cD).lerp(cE,nv);dir.intensity=1.0-.4*nv;
     lamp.intensity=1.85*nv;rim.intensity=1.55*nv;scr.intensity=1.05*nv;bulb.material.color.copy(bD).lerp(bN,nv);
     nightM.opacity=nv;starM.opacity=nv*(.65+.35*Math.sin(t*3));
     sunD.material.opacity=1-nv;sunG.material.opacity=.3*(1-nv);moonD.material.opacity=nv;moonG.material.opacity=.25*nv;cloudM.opacity=.9*(1-nv);

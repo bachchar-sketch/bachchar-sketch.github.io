@@ -169,3 +169,17 @@ nav a.brand:hover{color:var(--text)}
 .pc .pimg{float:none;width:100%;margin:6px 0 14px}
 .pc.wide .pimg{float:right;width:48%;margin:2px 0 12px 22px}
 @media(max-width:800px){.pc .pimg,.pc.wide .pimg{width:100%;float:none}}
+
+/* ---- mode clair : palette lavande / rouge ---- */
+:root[data-theme="light"]{--bg:#e6dcff;--surface:#f4efff;--text:#1b1024;--muted:#5d4d75;--accent:#cb3713;--line:#cdbcef;color-scheme:light}
+:root[data-theme="light"] nav{background:#cb3713;border-bottom:1px solid #cb3713;backdrop-filter:none}
+:root[data-theme="light"] nav a{color:#ffe4dc}
+:root[data-theme="light"] nav a:hover,:root[data-theme="light"] nav a.brand:hover{color:#fff}
+:root[data-theme="light"] nav a.brand{color:#fff}
+:root[data-theme="light"] nav a.brand .brandmark{background:#fff;border-radius:9px;padding:2px;box-sizing:content-box}
+:root[data-theme="light"] #theme{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.12)}
+:root[data-theme="light"] #stage{background:#efe8ff;border-color:#d9caf7;box-shadow:0 20px 60px rgba(80,40,140,.18)}
+:root[data-theme="light"] .card,:root[data-theme="light"] .pc{background:var(--surface)}
+:root[data-theme="light"] .disp{background:#f3ecff;border-color:#cb3713}
+:root[data-theme="light"] .hero h1{color:#cb3713}
+:root[data-theme="light"] h2{color:#1b1024}
