@@ -1,6 +1,6 @@
 :root{--bg:#f7f8fa;--surface:#fff;--text:#14212b;--muted:#5b6b78;--accent:#0f8b8d;--line:#e2e8ee;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07060c;--surface:#12101a;--text:#f4f1fa;--muted:#a79fb8;--accent:#b583ff;--line:#2a2238;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#07060c;--surface:#12101a;--text:#f4f1fa;--muted:#a79fb8;--accent:#b583ff;--line:#2a2238;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16211a;--surface:#000000;--text:#f6eee1;--muted:#a9b9a6;--accent:#fdad16;--line:#3a4c3a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16211a;--surface:#000000;--text:#f6eee1;--muted:#a9b9a6;--accent:#fdad16;--line:#3a4c3a;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
@@ -183,3 +183,12 @@ nav a.brand:hover{color:var(--text)}
 :root[data-theme="light"] .disp{background:#f3ecff;border-color:#cb3713}
 :root[data-theme="light"] .hero h1{color:#cb3713}
 :root[data-theme="light"] h2{color:#1b1024}
+
+/* ---- mode sombre : vert forêt, noir et jaune ---- */
+:root[data-theme="dark"] nav{background:color-mix(in srgb,#16211a 88%,transparent)}
+:root[data-theme="dark"] .card,:root[data-theme="dark"] .pc{background:#000;border-color:#3a4c3a}
+:root[data-theme="dark"] .badges span{border-color:rgba(253,173,22,.5);background:rgba(253,173,22,.1);color:#f6eee1}
+:root[data-theme="dark"] .disp{border-color:rgba(253,173,22,.6);background:rgba(253,173,22,.1)}
+:root[data-theme="dark"] .disp i{background:#fdad16;box-shadow:0 0 0 0 rgba(253,173,22,.7)}
+:root[data-theme="dark"] .grab{background:#fdad16!important;color:#0b120d!important}
+:root[data-theme="dark"] #stage{background:#0d1410;border-color:#3a4c3a}
