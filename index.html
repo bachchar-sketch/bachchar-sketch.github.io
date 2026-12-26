@@ -63,9 +63,9 @@
 </section>
 
 <section id="projets"><h2>Mes projets</h2><p class="hintp">Clique sur une image pour l’agrandir.</p><div class="proj">
-<div class="pc"><span class="num">01</span><h3>Détection du diabète</h3><img src="assets/projet-1-diabete.jpg" alt="Illustration : symptômes du diabète, glycémie à 1,18 g/L et HbA1c à 6,1 %" loading="lazy"><p>Développement d’un programme Python qui estime le risque de diabète à partir du poids, de la taille, de l’âge, de la glycémie et de l’IMC.</p><div class="chips"><span>Python</span></div></div>
-<div class="pc"><span class="num">02</span><h3>SupCard <small>Projet FabLab</small></h3><img src="assets/projet-2-supcard.jpg" alt="Illustration : un étudiant paie avec sa carte SupCard à la cafétéria" loading="lazy"><p>Carte NFC destinée aux étudiants de SupTech, qui simplifie la gestion de diverses transactions au sein de l’université en convertissant l’argent en points numériques.</p></div>
-<div class="pc"><span class="num">03</span><h3>Souris virtuelle &amp; commandes magiques par vision IA</h3><img src="assets/projet-3-souris-virtuelle.jpg" alt="Les cinq gestes de la main pour contrôler l’ordinateur" loading="lazy"><p>Contrôlez votre ordinateur Windows à distance, sans le toucher, par la main et les expressions du visage !</p>
+<div class="pc"><span class="num">01</span><h3>Détection du diabète</h3><img src="assets/projet-1-diabete.jpg" alt="Illustration : symptômes du diabète, glycémie à 1,18 g/L et HbA1c à 6,1 %" loading="lazy"><p>Programme Python qui estime le risque de diabète à partir de <b>5 variables</b> : poids, taille, âge, glycémie et IMC.</p><div class="chips"><span>Python</span></div></div>
+<div class="pc"><span class="num">02</span><h3>SupCard <small>Projet FabLab</small></h3><img src="assets/projet-2-supcard.jpg" alt="Illustration : un étudiant paie avec sa carte SupCard à la cafétéria" loading="lazy"><p>Carte NFC pour les étudiants de SupTech : <b>une seule carte</b> pour toutes les transactions du campus, l’argent converti en points numériques.</p></div>
+<div class="pc"><span class="num">03</span><h3>Souris virtuelle &amp; commandes magiques par vision IA</h3><img src="assets/projet-3-souris-virtuelle.jpg" alt="Les cinq gestes de la main pour contrôler l’ordinateur" loading="lazy"><p>Contrôlez un ordinateur Windows <b>sans le toucher</b> : <b>5 gestes</b> de la main, une simple webcam, aucun capteur.</p>
 <details open><summary>Les 5 gestes</summary><ul>
 <li>👆 <b>Index levé seul</b> : déplace le curseur fluidement à l’écran.</li>
 <li>👌 <b>Pincer pouce + index</b> : clic gauche (maintenir le pincement et déplacer la main pour le glisser-déposer).</li>
@@ -74,14 +74,17 @@
 <li>✊ <b>Poing fermé</b> : mode pause (reposer sa main).</li>
 </ul></details></div>
 <div class="pc"><div class="ptxt"><span class="num">04</span><span class="badge">En cours</span><h3>PREVIMED AI</h3><figure class="pimg"><img src="assets/projet-4-previmed-ai.jpg" alt="Tableau de bord PREVIMED AI : prédiction du risque, IA explicable SHAP, dossiers patients et assistant médical" loading="lazy"></figure>
-<p>Plateforme web intelligente d’aide à la décision médicale, conçue pour exploiter l’intelligence artificielle et le machine learning dans l’analyse et le suivi des données de santé.</p>
-<p>Le projet vise à développer un système capable d’analyser différents paramètres médicaux afin d’estimer les niveaux de risque associés à certaines pathologies chroniques, notamment le diabète, les maladies cardiovasculaires et l’hypertension artérielle. Il intègre des modèles prédictifs qui classent les risques en niveaux faible, moyen ou élevé, ainsi que des techniques d’IA explicable (Explainable AI), notamment SHAP, pour identifier les facteurs qui influencent les résultats et faciliter leur interprétation.</p>
-<p>La plateforme permet également la gestion des dossiers patients, l’historique des consultations, le suivi de l’évolution des indicateurs de santé et la visualisation des résultats à travers des tableaux de bord interactifs destinés aux patients et aux professionnels de santé.</p>
-<p>En complément, PREVIMED AI intègre un assistant conversationnel intelligent basé sur l’architecture RAG (Retrieval-Augmented Generation), qui répond aux questions des utilisateurs à partir de sources documentaires médicales fiables et fournit des informations contextualisées.</p>
+<p>Plateforme web d’aide à la décision médicale : elle estime le risque de <b>3 pathologies chroniques</b> (diabète, cardiovasculaire, hypertension) et explique chaque prédiction.</p>
+<ul>
+<li><b>Modèles prédictifs</b> qui classent le risque en faible, moyen ou élevé.</li>
+<li><b>IA explicable (SHAP)</b> : les facteurs qui pèsent réellement sur chaque résultat.</li>
+<li><b>Assistant conversationnel RAG</b> branché sur des sources médicales fiables.</li>
+<li><b>Dossiers patients</b>, historique des consultations et tableaux de bord interactifs.</li>
+</ul>
 <div class="chips"><span>Java Spring Boot</span><span>Python</span><span>SQL</span><span>Machine learning</span><span>SHAP</span><span>RAG</span></div></div>
 </div>
 <div class="pc wide"><div class="ptxt"><span class="num">05</span><h3>AI Protector</h3><figure class="pimg"><img src="assets/projet-5-ai-protector.jpg" alt="Schéma du système AI Protector : détection du visage, alerte, détection de plusieurs visages et rapport final" loading="lazy"></figure>
-<p><b>Système intelligent de surveillance des examens par vision IA.</b> L’objectif est de surveiller automatiquement un étudiant pendant un examen à l’aide de sa webcam.</p>
+<p><b>Système de surveillance d’examen par vision IA</b> : <b>5 règles de détection</b> en temps réel depuis la webcam de l’étudiant.</p>
 <ol>
 <li><b>Regard vers l’écran</b> : le système vérifie que l’étudiant regarde son écran.</li>
 <li><b>Détection du regard</b> : s’il tourne la tête vers la gauche ou la droite, une anomalie est détectée.</li>
