@@ -309,6 +309,7 @@
   var S=scene('stack3d',40,14);
   S.sc.add(new THREE.AmbientLight(0xffffff,.85));var dl=new THREE.DirectionalLight(0xffffff,.9);dl.position.set(3,5,8);S.sc.add(dl);
   var names=['Python','Flask','Scikit-learn','Java','SQL','Machine Learning','Chatbot','LaTeX','Data mining','HTML','CSS','Pandas','Analyse statistique','Matplotlib'],cols=[0xfde68a,0xbfdbfe,0xfbcfe8,0xfed7aa,0xbbf7d0,0xddd6fe,0xa5f3fc,0xfecaca,0xfef08a,0xfdba74,0x93c5fd,0xc4b5fd,0x86efac,0xf9a8d4],B=[],mp={x:99,y:99},hx=6,hy=5;
+  if((document.documentElement.lang||'fr').toLowerCase().indexOf('en')===0){names=names.map(function(n){return n==='Analyse statistique'?'Statistical analysis':n;});}
   names.forEach(function(n,i){
     var rad=n.length>9?1.05:.8,m=new THREE.Mesh(new THREE.SphereGeometry(rad,32,24),new THREE.MeshStandardMaterial({color:cols[i],roughness:.3}));
     var c=document.createElement('canvas');c.width=256;c.height=128;var x=c.getContext('2d');
