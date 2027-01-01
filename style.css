@@ -229,3 +229,6 @@ nav a.brand:hover{color:var(--text)}
 }
 @media (max-width:800px){#stage .greet{left:20%;top:8%;max-width:68%;font-size:.8rem;padding:9px 12px}}
 @media (prefers-reduced-motion: reduce){#stage.saying .greet{animation:none;opacity:0}}
+
+.pc .srclink{margin:10px 0 2px}
+.pc .srclink .btn{font-size:.92rem}

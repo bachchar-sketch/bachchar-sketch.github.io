@@ -90,14 +90,20 @@
 <section id="projets"><h2>Mes projets</h2><p class="hintp">Clique sur une image pour l’agrandir.</p><div class="proj">
 <div class="pc"><span class="num">01</span><h3>Détection du diabète</h3><img src="assets/projet-1-diabete.jpg" alt="Illustration : symptômes du diabète, glycémie à 1,18 g/L et HbA1c à 6,1 %" loading="lazy"><p>Programme Python qui estime le risque de diabète à partir de <b>5 variables</b> : poids, taille, âge, glycémie et IMC.</p><div class="chips"><span>Python</span></div></div>
 <div class="pc"><span class="num">02</span><h3>SupCard <small>Projet FabLab</small></h3><img src="assets/projet-2-supcard.jpg" alt="Illustration : un étudiant paie avec sa carte SupCard à la cafétéria" loading="lazy"><p>Carte NFC pour les étudiants de SupTech : <b>une seule carte</b> pour toutes les transactions du campus, l’argent converti en points numériques.</p></div>
-<div class="pc"><span class="num">03</span><h3>Souris virtuelle &amp; commandes magiques par vision IA</h3><img src="assets/projet-3-souris-virtuelle.jpg" alt="Les cinq gestes de la main pour contrôler l’ordinateur" loading="lazy"><p>Contrôlez un ordinateur Windows <b>sans le toucher</b> : <b>5 gestes</b> de la main, une simple webcam, aucun capteur.</p>
-<details open><summary>Les 5 gestes</summary><ul>
-<li>👆 <b>Index levé seul</b> : déplace le curseur fluidement à l’écran.</li>
-<li>👌 <b>Pincer pouce + index</b> : clic gauche (maintenir le pincement et déplacer la main pour le glisser-déposer).</li>
-<li>🤞 <b>Pincer pouce + majeur</b> : clic droit.</li>
-<li>✌️ <b>Index + majeur levés</b> : défilement haut / bas.</li>
-<li>✊ <b>Poing fermé</b> : mode pause (reposer sa main).</li>
-</ul></details></div>
+<div class="pc"><span class="num">03</span><h3>Souris virtuelle &amp; commandes magiques par vision IA</h3><img src="assets/projet-3-souris-virtuelle.jpg" alt="Les cinq gestes de la main pour contrôler l’ordinateur" loading="lazy"><p>Contrôlez un ordinateur Windows <b>sans le toucher</b> : une simple webcam lit la main et le visage, et le programme agit sur la souris puis sur le système. <b>Aucun capteur, aucune souris.</b></p>
+<ul>
+<li><b>Curseur</b> : index levé seul, zone active recadrée et lissage pour supprimer le tremblement.</li>
+<li><b>Clics</b> : pincement pouce + index pour le clic gauche et le glisser-déposer, pouce + majeur pour le clic droit.</li>
+<li><b>Défilement</b> : index et majeur levés, le mouvement vertical fait défiler la page.</li>
+<li><b>Pause</b> : poing fermé, la main se repose sans déplacer le curseur.</li>
+<li><b>Bouche ouverte</b> : ouvre YouTube dans le navigateur, avec un délai anti-répétition.</li>
+<li><b>Main devant la bouche</b> : extinction du PC après un compte à rebours de 3 secondes, annulable en retirant la main.</li>
+</ul>
+<div class="chips"><span>Python</span><span>MediaPipe HandLandmarker</span><span>MediaPipe FaceLandmarker</span><span>OpenCV</span><span>PyAutoGUI</span><span>NumPy</span></div>
+<!-- LIEN CODE : quand le depot sera public, remplacer # par son URL puis decommenter ces deux lignes
+<p class="srclink"><a class="btn s" href="#">Voir le code sur GitHub</a></p>
+-->
+</div>
 <div class="pc"><div class="ptxt"><span class="num">04</span><h3>AVC Helper</h3><figure class="pimg"><img src="assets/projet-4-avc-helper.jpg" alt="Une femme assise dans son fauteuil, face au téléphone qui la filme, le visage asymétrique : la commissure des lèvres et la joue affaissées d’un côté" loading="lazy"></figure>
 <p>Application web qui aide à reconnaître les signes d’un <b>AVC</b> avec le test <b>FAST</b>, et qui met le <b>141</b> à portée de main. Une analyse par caméra mesure la symétrie du visage et la hauteur des bras.</p>
 <ul>
